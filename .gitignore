@@ -1,0 +1,9 @@
+# Ignore env and Python artifacts
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+project.tar.gz
+project.zip
+.env.local
